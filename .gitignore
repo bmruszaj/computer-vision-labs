@@ -1,0 +1,54 @@
+# Local environment and tooling
+.venv/
+.ruff_cache/
+__pycache__/
+.ipynb_checkpoints/
+
+# Generated / throwaway artifacts
+output.png
+* copy.ipynb
+
+# Archives and course handouts
+*.zip
+*.pdf
+
+# Root sample data
+dane/
+dane.zip
+
+# Lab 1 assets and theory materials
+L1/*.bmp
+L1/*.jpg
+L1/Lab1_teoria/
+L1/Lab1_teoria.zip
+
+# Lab 2 assets and theory materials
+L2/*.bmp
+L2/*.jpg
+L2/*.png
+L2/Lab2_teoria/
+L2/Lab2_teoria.zip
+
+# Lab 3 assets and theory materials
+L3/*.jpg
+L3/*.png
+L3/Lab3_teoria.pdf
+
+# Lab 4 assets, papers, and packaged materials
+L4/*.jpg
+L4/*.png
+L4/*.pdf
+L4/*.zip
+L4/Lab4_dane/
+L4/Lab4_teoria/
+
+# Lab 5 raw images and course materials
+L5/Lab5_teoria/
+L5/Lab5_zadania/*.jpg
+L5/Lab5_zadania/*.pdf
+L5/Lab5_zadania/*.zip
+L5/Lab5_zadania/Lab5_teoria.ipynb
+
+# Lab 7 video assets and packaged materials
+L7/dane/
+L7/*.zip

@@ -1,0 +1,2 @@
+Przy złączaniu zdjęć robimy przysłanianie z mieszaniem (przeźroczystość) gdzieś taka opcja jest w kodzie
+To nie są dwie osobne listy tylko w części badawczej robimy pipeline a w drugiej tylko go uzywamy (prawie)

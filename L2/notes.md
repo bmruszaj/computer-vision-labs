@@ -1,0 +1,9 @@
+- uzywac mapy hot do obrazowania
+- operator cannego czegos nie robi preprocessingu, trzeba pamietac o tym albo swiadomie nie robic
+- zwracac uwage na wartosci parametrow redukcji szumu
+- w zad2 prosze nie robic grid search 3d (dwa parametry cannego i jeden redukcji)
+- conajwyzej mozna znalezc cos grid search a potem krecic jednym
+- w zad3 nie trzeba calego poszukiwania od nowa
+- w zad4 wariancja miedzyklasowa musi byc parametrem
+- jeden parametr rozkladu bimodalnego bedzie sie roznil dla 1 i 2 cropa królika
+- przebadac 3 rozklady i cos tam powiedziec

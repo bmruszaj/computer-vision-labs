@@ -1,0 +1,2 @@
+- w zad 1 kot moze miec nawet 100 puzli ale zeby te puzle byly te same wewnatrz ale róznily sie od innych
+- w zad 2 standardowa metoda to lokalne minima
